@@ -65,7 +65,11 @@ func _ready() -> void:
 	question.add_theme_constant_override("shadow_offset_y",3)
 	make_button(plate,confirm,Vector2(121,184),0.65)
 	make_button(plate,cancel,Vector2(312,184),2.4)
-	confirm.pressed.connect(func(): get_tree().quit())
+	confirm.pressed.connect(func():
+		confirm.disabled = true
+		cancel.disabled = true
+		await get_tree().create_timer(0.3).timeout
+		get_tree().quit())
 	cancel.pressed.connect(dismiss)
 	for current in [confirm,cancel]:
 		var other: Button = cancel if current == confirm else confirm
@@ -126,6 +130,6 @@ func dismiss() -> void:
 	previous_focus = null
 
 func _input(event: InputEvent) -> void:
-	if visible and event.is_action_pressed("ui_cancel"):
+	if visible and not confirm.disabled and event.is_action_pressed("ui_cancel"):
 		get_viewport().set_input_as_handled()
 		dismiss()

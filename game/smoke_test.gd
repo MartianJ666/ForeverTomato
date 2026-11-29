@@ -327,6 +327,7 @@ func run() -> void:
 			if child is Button: check(frame.encloses(child.get_global_rect()),"Choice inside panel "+lang+" "+child.text.strip_edges())
 		game.close_panel()
 	game.sound.stop()
+	game.score.stop()
 	game.sound.stream=null
 	await create_timer(0.4).timeout
 	print("SMOKE RESULT: %d failures" % failures)

@@ -23,6 +23,7 @@ var grease_time := 0.0
 var ash_time := 0.0
 var staff_fall := 0.0
 var sound := AudioStreamPlayer.new()
+var score := preload("res://background_score.gd").new()
 var dialogue := preload("res://scene_dialogue.gd").new()
 var inspection := preload("res://object_inspection.gd").new()
 var drag_stick := preload("res://drag_stick.gd").new()
@@ -44,6 +45,8 @@ func _ready() -> void:
 	print_ui.root.add_child(drag_stick)
 	print_ui.root.add_child(inspection)
 	inspection.setup(self)
+	add_child(score)
+	quit_dialog.confirm.pressed.connect(score.stop)
 
 func line(id: String) -> String:
 	var pair: Array = copy.get(id, [])
