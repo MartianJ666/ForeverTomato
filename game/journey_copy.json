@@ -1,0 +1,1016 @@
+{
+  "photo": [
+    "猫咪相框",
+    "Cat photo frame"
+  ],
+  "photo_reply": [
+    "这只猫叫狮子头。",
+    "The cat's called Lionhead."
+  ],
+  "drawer": [
+    "排班抽屉",
+    "Shift drawer"
+  ],
+  "firecase": [
+    "玻璃柜",
+    "Glass case"
+  ],
+  "case_need": [
+    "得先装备锤子才能砸开玻璃。",
+    "Equip the hammer first to smash the glass."
+  ],
+  "case_open": [
+    "吞下薯片味的钥匙，拿走钱包和灭火器。锤子留着开小门。",
+    "Swallowed a chip-flavored key, took wallet and extinguisher. Hammer opens the small door."
+  ],
+  "extinguisher": [
+    "灭火器",
+    "Extinguisher"
+  ],
+  "fries": [
+    "薯条",
+    "Fries"
+  ],
+  "fries_reply": [
+    "留着发烧加班吃的薯条。",
+    "Emergency fries saved for overtime fevers."
+  ],
+  "gate_need": [
+    "先砸开玻璃柜，再装备锤子敲这扇门。",
+    "Smash the glass case first, then equip the hammer for this door."
+  ],
+  "dark_need": [
+    "最后一个走不关灯，好像会被扣工资……",
+    "Pretty sure my pay gets docked if I'm last out and leave the lights on..."
+  ],
+  "power": [
+    "小配电室",
+    "Small power room"
+  ],
+  "torch_reply": [
+    "用锤子和吞下去的钥匙换了把手电筒，正好照公司黑漆漆的地下通道。",
+    "The hammer and swallowed key got me a flashlight. Handy for the dark office underpass."
+  ],
+  "juice_bucket": [
+    "番茄汁桶",
+    "Tomato juice bucket"
+  ],
+  "catch_juice": [
+    "番茄玩偶：等天变红了，回走廊用桶接满汁水。",
+    "Tomato plushie: When the sky's red, go back to the hall and fill the bucket with juice."
+  ],
+  "juice_full": [
+    "桶装满了。",
+    "Bucket's full."
+  ],
+  "valve": [
+    "阀门",
+    "Valve"
+  ],
+  "valve_reply": [
+    "花洒停了，总算够得着那块肥皂了。",
+    "Shower's off, so I can reach the soap now."
+  ],
+  "valve_need": [
+    "先去把阀门关了吧。",
+    "Close the valve first."
+  ],
+  "mirror": [
+    "镜子",
+    "Mirror"
+  ],
+  "mirror_need": [
+    "先倒桶里的水把镜子冲干净。",
+    "Pour water from the bucket to rinse the mirror first."
+  ],
+  "mirror_reply": [
+    "镜面上写着“患者已拒药37天”。",
+    "The mirror reads: \"Patient refused meds for 37 days.\""
+  ],
+  "toilet": [
+    "马桶",
+    "Toilet"
+  ],
+  "toilet_water": [
+    "来也匆匆，去也冲冲。",
+    "Easy come, easy flush."
+  ],
+  "toilet_juice": [
+    "马桶吐出一颗新鲜番茄。",
+    "The toilet spits out a fresh tomato."
+  ],
+  "window_hit": [
+    "抡起锤子砸了一下窗户。",
+    "Hit the window with the hammer."
+  ],
+  "glass_need": [
+    "玻璃还没砸开，总不能拿头撞吧。",
+    "Break the glass first. I'm not diving through solid glass."
+  ],
+  "hammer_jump": [
+    "跳下去",
+    "Jump"
+  ],
+  "jump_warn": [
+    "带着满桶跳下去能直接回家；空桶跳就得退回最近的存档。",
+    "Jump with a full bucket to reach home. An empty one sends you back to your last save."
+  ],
+  "shortcut": [
+    "稳稳落在猫旁边，手里还攥着番茄。",
+    "Landed right by the cat, tomato in hand."
+  ],
+  "fall": [
+    "摔了个结实，又退回上一个存档点了。",
+    "Hit the ground hard. Back to the last save point."
+  ],
+  "manager": [
+    "经理室",
+    "Manager's Office"
+  ],
+  "manager_goal": [
+    "关掉三台设备，换两次肢体，正面找经理后再把KPI清零。",
+    "Turn off three devices, swap limbs twice, confront the manager, then set the KPI to zero."
+  ],
+  "manager_intro": [
+    "关掉三台设备，换两次肢体，正面找经理后再把KPI清零。",
+    "Turn off three devices, swap limbs twice, confront the manager, then set the KPI to zero."
+  ],
+  "projector": [
+    "投影仪",
+    "Projector"
+  ],
+  "cooler": [
+    "饮水机",
+    "Water Cooler"
+  ],
+  "coffee": [
+    "咖啡机",
+    "Coffee Maker"
+  ],
+  "trophy": [
+    "奖杯",
+    "Trophy"
+  ],
+  "chalk": [
+    "粉笔",
+    "Chalk"
+  ],
+  "boss": [
+    "部门经理",
+    "Dept. Manager"
+  ],
+  "device_off": [
+    "拔掉电源，吵人的“汇报音”总算消停了。",
+    "Unplugged it. The noisy \"status alerts\" finally stopped."
+  ],
+  "trophy_reply": [
+    "经理桌灭火器",
+    "Desk Extinguisher"
+  ],
+  "boss_watch": [
+    "这屋里得换两次手脚才撑得住。",
+    "I'll need to swap limbs twice to survive."
+  ],
+  "boss_talk": [
+    "关掉三台设备，换两次肢体，正面找经理后再把KPI清零。",
+    "Turn off three devices, swap limbs twice, confront the manager, then set the KPI to zero."
+  ],
+  "boss_strike": [
+    "这一下真够疼。",
+    "That really hurts."
+  ],
+  "boss_observe": [
+    "这屋里得换两次手脚才撑得住。",
+    "I'll need to swap limbs twice to survive."
+  ],
+  "boss_hit": [
+    "他挨了一记。",
+    "Direct hit."
+  ],
+  "boss_win": [
+    "经理总算倒下了，掉出一条左腿，左手也解锁了。现在去把KPI清零。",
+    "Manager's down. Dropped a left leg, and my left hand unlocked. Time to zero the KPI."
+  ],
+  "leg": [
+    "左腿",
+    "Left Leg"
+  ],
+  "kpi_ok": [
+    "把KPI拉到零。",
+    "Pulled KPI to zero."
+  ],
+  "kpi_need": [
+    "当着经理的面把KPI清零不太礼貌，先解决掉他再说。",
+    "Zeroing the KPI right in front of him feels rude. Deal with the manager first."
+  ],
+  "manager_locked": [
+    "关掉三台设备，换两次肢体，正面找经理后再把KPI清零。",
+    "Turn off three devices, swap limbs twice, confront the manager, then set the KPI to zero."
+  ],
+  "close_door": [
+    "关门",
+    "Close Door"
+  ],
+  "floor_need": [
+    "这层还没解锁。",
+    "Floor locked."
+  ],
+  "floor_open": [
+    "B1通往地下车库，警铃那边大概能拐进杂物间。",
+    "B1 opens to the garage. The alarm side leads to storage."
+  ],
+  "garage": [
+    "地下车库",
+    "B1 Garage"
+  ],
+  "garage_goal": [
+    "拆完三辆车凑齐零件，给小吃车加油点火。",
+    "Strip three cars for parts, then fuel and start the food cart."
+  ],
+  "garage_intro": [
+    "我是进后室了吗？空荡荡的，就停着几辆车。",
+    "Did I wander into the Backrooms? Nobody here, just a few cars."
+  ],
+  "car1": [
+    "1号车",
+    "Car #1"
+  ],
+  "car2": [
+    "2号车",
+    "Car #2"
+  ],
+  "car3": [
+    "3号车",
+    "Car #3"
+  ],
+  "tank": [
+    "油箱",
+    "Fuel Tank"
+  ],
+  "gauge": [
+    "压力表",
+    "Pressure Gauge"
+  ],
+  "heart": [
+    "心脏",
+    "Heart"
+  ],
+  "pump": [
+    "加油枪",
+    "Fuel Nozzle"
+  ],
+  "assemble": [
+    "三个碎片在半空中合在了一起。",
+    "The three fragments fuse together in midair."
+  ],
+  "cart": [
+    "小吃车",
+    "Food Cart"
+  ],
+  "oil": [
+    "加油",
+    "Add Fuel"
+  ],
+  "ignite": [
+    "点火",
+    "Ignite"
+  ],
+  "oil_first": [
+    "还没加油呢，点不着。",
+    "No fuel in it yet. It won't light."
+  ],
+  "cart_done": [
+    "一根淀粉肠。配番茄条吃应该不错。",
+    "A starch sausage. Should go well with tomato strips."
+  ],
+  "garage_locked": [
+    "门锁着。",
+    "Door's locked."
+  ],
+  "choose_route": [
+    "两条路：下地下车库，或者走警铃那边。",
+    "Two ways to go: down to the garage, or follow the alarm."
+  ],
+  "garage_route": [
+    "车库路线",
+    "Garage Route"
+  ],
+  "alarm_route": [
+    "警铃路线",
+    "Alarm Route"
+  ],
+  "bell_truth": [
+    "番茄玩偶：你该按报警。",
+    "Tomato plushie: Ring the bell."
+  ],
+  "shortcut_quip": [
+    "中间那几层呢？",
+    "Best commute shortcut ever."
+  ],
+  "sky_hint": [
+    "等天变红了，回走廊用桶接满汁水。",
+    "When the sky's red, go back to the hall and fill the bucket with juice."
+  ],
+  "suds_label": ["白沫", "Suds"],
+  "water_label": ["水", "Water"],
+  "sit": [
+    "坐下",
+    "Sit"
+  ],
+  "chair_sit": [
+    "这椅子居然能坐。不过我急着回家。",
+    "You can actually sit in this chair. Still, I need to get home."
+  ],
+  "chair_hit": [
+    "轮子纹丝不动。",
+    "The wheels won't budge."
+  ],
+  "chair_oil": [
+    "浇了点燃料。",
+    "Doused it in fuel."
+  ],
+  "chair_soap": [
+    "现在地面湿滑，小心脚下。",
+    "The floor is wet now. Watch your step."
+  ],
+  "chair_water": [
+    "现在地面湿滑，小心脚下。",
+    "The floor is wet now. Watch your step."
+  ],
+  "chair_roll": [
+    "轮椅一下冲了出去，注意走廊拐弯。",
+    "Wheel dash is rolling. Watch the hallway turns."
+  ],
+  "chair_need": [
+    "轮轴锈死了，得找点东西润滑：燃料、肥皂，或者一桶水。",
+    "Axles are rusted shut. Needs grease: fuel, soap, or a bucket of water."
+  ],
+  "street_goal": [
+    "还得过完三条路口才能到家。今天谁也别想挡我吃番茄。",
+    "Have to clear all three crossings first. Nobody's keeping me from my tomatoes."
+  ],
+  "street_intro": [
+    "看来等一会红灯就好。",
+    "Looks like I just have to wait out the red light."
+  ],
+  "chips": [
+    "薯片",
+    "Chips"
+  ],
+  "chips_taken": [
+    "顺了包薯片。",
+    "Grabbed a bag of chips."
+  ],
+  "sprint": [
+    "轮椅冲刺",
+    "Wheel Dash"
+  ],
+  "smash": [
+    "重砸",
+    "Smash"
+  ],
+  "tunnel": [
+    "地下通道",
+    "Tunnel"
+  ],
+  "fever": [
+    "发烧",
+    "Fever"
+  ],
+  "wrong_tool": [
+    "这招不管用，换个别的试试。",
+    "That won't work here. Try something else."
+  ],
+  "tunnel_dark": [
+    "通道里黑漆漆的。屏住呼吸，听清车流间隙再过。",
+    "Pitch dark in here. Hold your breath and listen for gaps in the traffic."
+  ],
+  "crossing_done": [
+    "又过一个路口。",
+    "Another crossing down."
+  ],
+  "street_done": [
+    "三条路口全过完了。",
+    "All three crossings cleared."
+  ],
+  "street_gate": [
+    "还得过完三条路口才能到家。今天谁也别想挡我吃番茄。",
+    "Have to clear all three crossings first. Nobody's keeping me from my tomatoes."
+  ],
+  "toolshelf": [
+    "耗材架：选替换件",
+    "Supply Rack: Swap"
+  ],
+  "hand_rack": [
+    "右手架",
+    "Right-Hand Rack"
+  ],
+  "snap_need": [
+    "攻击失败，退回经理办公室门口重来。",
+    "Attack failed. Back to the manager's office entrance to try again."
+  ],
+  "stage_one": [
+    "普通车流",
+    "Normal Traffic"
+  ],
+  "stage_two": [
+    "公交路口",
+    "Bus Crossing"
+  ],
+  "stage_three": [
+    "旋转地铁口",
+    "Rotating Subway"
+  ],
+  "soy": [
+    "滑溜肥皂手",
+    "Slippery Soap Hand"
+  ],
+  "restored_leg": [
+    "冲刺左腿",
+    "Left Leg (Sprint)"
+  ],
+  "milk": [
+    "牛奶奖杯",
+    "Milk Trophy"
+  ],
+  "fired": [
+    "解雇灭火器",
+    "Fired Extinguisher"
+  ],
+  "gas": [
+    "手泵油枪",
+    "Hand Gas Pump"
+  ],
+  "links": [
+    "九节香肠",
+    "Nine Sausage Links"
+  ],
+  "clue_photo": [
+    "一只叫“狮子头”的猫。",
+    "A cat named Lionhead."
+  ],
+  "clue_mirror": [
+    "镜面上写着“患者已拒药37天”。",
+    "The mirror reads: \"Patient refused meds for 37 days.\""
+  ],
+  "journal_clues": [
+    "已收集线索",
+    "Clues Collected"
+  ],
+  "hush": [
+    "按住 Shift 偷看病房。",
+    "Hold Shift to peek at the ward."
+  ],
+  "backtrack": [
+    "返回",
+    "Go Back"
+  ],
+  "shelf": [
+    "顶层货架",
+    "Top Shelf"
+  ],
+  "climb": [
+    "爬上去",
+    "Climb Up"
+  ],
+  "knock": [
+    "敲一敲",
+    "Knock"
+  ],
+  "spray": [
+    "喷一下",
+    "Spray"
+  ],
+  "shelf_done": [
+    "拿到一串香肠和过期薯片。",
+    "Got linked sausages and expired chips."
+  ],
+  "sausage": [
+    "连体香肠",
+    "Linked Sausage"
+  ],
+  "rat": [
+    "死老鼠",
+    "Dead Mouse"
+  ],
+  "take_mouse": [
+    "拿走死老鼠",
+    "Take Dead Mouse"
+  ],
+  "ac": [
+    "空调",
+    "Air Conditioner"
+  ],
+  "hit_btn": [
+    "砸",
+    "Hit"
+  ],
+  "talk_btn": [
+    "搭话",
+    "Talk"
+  ],
+  "watch_btn": [
+    "观察",
+    "Observe"
+  ],
+  "slam_btn": [
+    "砸碎红绿灯",
+    "Smash Traffic Light"
+  ],
+  "toll1": [
+    "路口 I",
+    "Crossing I"
+  ],
+  "toll2": [
+    "路口 II",
+    "Crossing II"
+  ],
+  "toll3": [
+    "路口 III",
+    "Crossing III"
+  ],
+  "first_step": [
+    "电梯：先按关门，再按 B1。",
+    "Elevator: press Close, then B1."
+  ],
+  "note_cat": [
+    "猫咪照片",
+    "Cat Photo"
+  ],
+  "note_mirror": [
+    "病历",
+    "Medical Record"
+  ],
+  "fuel_hint": [
+    "装备燃料手，先铺油再点火。",
+    "Equip the fuel hand, lay down oil, then light it."
+  ],
+  "equip_hint": [
+    "Shift 切换右手，点击槽位选择肢体；水桶单独拎着。",
+    "Shift swaps your right hand. Click slots to pick limbs. You carry the bucket separately."
+  ],
+  "inspect_key_hint": [
+    "用锤子砸玻璃柜，再去砸门。",
+    "Smash the glass cabinet with the hammer, then hit the door."
+  ],
+  "photo_lore": [
+    "翻过照片，背面写着猫的名字：狮子头。",
+    "You flip the photo over. The cat's name is written on the back: Lionhead."
+  ],
+  "hand_lore": [
+    "我自己的手。",
+    "My own hand."
+  ],
+  "hammer_lore": [
+    "又短又钝的小锤。",
+    "Short and blunt."
+  ],
+  "wheel_lore": [
+    "带轮子的腿。",
+    "A leg on wheels."
+  ],
+  "tart_lore": [
+    "又长又酥的蛋挞手臂，脆得一碰就要掉渣。",
+    "Long, flaky egg-tart arm. Looks ready to crumble at the slightest tap."
+  ],
+  "doll_hint": [
+    "玩偶小声说：看看那些发亮的东西，再试试换只手。",
+    "The doll whispers, \"Check the glowing things, and try switching hands.\""
+  ],
+  "ending_shortcut": [
+    "我攥着番茄摔在自家门口。狮子头蹲在那儿，静静看着我。",
+    "I land outside my door clutching a tomato. Lionhead watches calmly from the step."
+  ],
+  "street_late": [
+    "这红灯怎么亮这么久。有没有别的路能过去？",
+    "This red light is taking forever. Is there another way across?"
+  ],
+  "clock_end": [
+    "时间走了，那个人也走了。他把锤子留了下来。",
+    "Time moved on, and so did the man. He left his hammer behind."
+  ],
+  "chair_end": [
+    "现在地面湿滑，小心脚下。",
+    "The floor is wet now. Watch your step."
+  ],
+  "leave_mouse": [
+    "不管鼠标",
+    "Leave the mouse"
+  ],
+  "rat_spawn": [
+    "值班鼠王",
+    "Night-Shift Rat"
+  ],
+  "rat_boss": [
+    "值班鼠王",
+    "Night-Shift Rat"
+  ],
+  "observe_rat": [
+    "先喷退它，再拿火腿肠砸。",
+    "Spray it back first, then whack it with the sausage."
+  ],
+  "rat_repel": [
+    "大老鼠被呛得连连后退。",
+    "The rat coughs and backs off."
+  ],
+  "rat_hit": [
+    "火腿肠结结实实抽在鼠头上，听着就疼。",
+    "The sausage lands right on its head with a solid thud."
+  ],
+  "rat_win": [
+    "大老鼠夹着尾巴逃走了，这下没人拦路了。",
+    "The rat bolts with its tail between its legs. Way clear."
+  ],
+  "cabinet_need": [
+    "老鼠挡着路，柜门也锈死了。先喷退它砸两次，再给柜门上油。",
+    "The rat blocks a rusted cabinet. Spray and hit it twice, then oil the cabinet."
+  ],
+  "ad": [
+    "前台广告屏",
+    "Reception screen"
+  ],
+  "ad_x": [
+    "点中三个叉号就能关掉弹窗，点到圆圈会全部重置。",
+    "Hit three Xs to close the popup. Hit a circle and it all resets."
+  ],
+  "ad_reward": [
+    "三个叉全点中了。",
+    "All three Xs hit."
+  ],
+  "ad_trap": [
+    "吞了你一张纸。",
+    "Eats one of your papers."
+  ],
+  "ad_wait": [
+    "等广告播完",
+    "Wait out the ad"
+  ],
+  "ad_skip": [
+    "跳过广告",
+    "Skip ad"
+  ],
+  "ad_clear": [
+    "广告关了，同事们的头也跟着黑屏了。还好钱包拿回来了。",
+    "Closed the ads, and my coworkers' heads went dark. At least I got my wallet back."
+  ],
+  "cat_prompt": [
+    "阳台上蹲着一只猫。",
+    "A cat sits on the balcony."
+  ],
+  "call_cat": [
+    "喊“狮子头”",
+    "Call 'Lionhead'"
+  ],
+  "cat_name_reply": [
+    "“狮子头”听见名字就站起身，领你走向窗边。",
+    "Lionhead hears its name, gets up, and leads you over to the window."
+  ],
+  "chips_feed": [
+    "猫嚼完一片薯片，往旁边挪了半步，刚好够你翻窗。",
+    "The cat crunches a chip and moves aside. Just enough room to climb out the window."
+  ],
+  "tomato_feed": [
+    "猫叼着番茄走了。窗边空出来了，翻出去吧。",
+    "The cat walks off with the tomato. The window is clear now. Climb out."
+  ],
+  "sausage_feed": [
+    "吃饱了，总算肯让你过去。",
+    "Finally lets you pass."
+  ],
+  "starch_feed": [
+    "它吃撑了。",
+    "It's stuffed."
+  ],
+  "mouse_feed": [
+    "阳台空荡荡的。",
+    "The balcony is empty."
+  ],
+  "oil_feed": [
+    "阳台空荡荡的。",
+    "The balcony is empty."
+  ],
+  "soap_feed": [
+    "阳台空荡荡的。",
+    "The balcony is empty."
+  ],
+  "cat_sleep": [
+    "等它睡着",
+    "Wait till it sleeps"
+  ],
+  "cat_sleep_reply": [
+    "你看着它闭上眼。",
+    "You watch it doze off."
+  ],
+  "cat_food_reply": [
+    "吃饱了，总算肯让你过去。",
+    "Finally lets you pass."
+  ],
+  "cat_gone_reply": [
+    "阳台空荡荡的。",
+    "The balcony is empty."
+  ],
+  "cat_stuffed_reply": [
+    "它吃撑了。",
+    "It's stuffed."
+  ],
+  "ending_hint": [
+    "关闭结局后按住 Shift，看看医院原本的样子。",
+    "Hold Shift after closing the ending to see what the hospital really looks like."
+  ],
+  "ending_note": [
+    "口袋里多了张前台开的出院证明。",
+    "A discharge slip from the front desk sits in your pocket."
+  ],
+  "ending_cat": [
+    "“狮子头”听见名字就站起身，领你走向窗边。",
+    "Lionhead hears its name, gets up, and leads you over to the window."
+  ],
+  "manager_supply": [
+    "经理桌灭火器",
+    "Desk Extinguisher"
+  ],
+  "help_controls": [
+    "A/D 移动；Space 跳起来；F/J/Enter 交互；1-4/Shift 装备；R 回溯；Tab 笔记；Esc 暂停；F11 全屏",
+    "A/D: Move; Space: Jump; F/J/Enter: Interact; 1-4/Shift: Equip; R: Rewind; Tab: Notes; Esc: Pause; F11: Fullscreen"
+  ],
+  "slot_r": [
+    "右手",
+    "Right Hand"
+  ],
+  "slot_l": [
+    "左手",
+    "Left Hand"
+  ],
+  "slot_leg": [
+    "左腿",
+    "Left Leg"
+  ],
+  "put_left": [
+    "下件放左手",
+    "Next in Left Hand"
+  ],
+  "look": [
+    "查看",
+    "Look"
+  ],
+  "back": [
+    "离开",
+    "Leave"
+  ],
+  "red_packet": [
+    "领红包",
+    "Claim Red Packet"
+  ],
+  "starch_name": [
+    "淀粉肠",
+    "Starch Sausage"
+  ],
+  "tomato_name": [
+    "番茄",
+    "Tomato"
+  ],
+  "water_name": [
+    "倒光水到地上",
+    "Dump Water on Floor"
+  ],
+  "soap_spent": [
+    "用完肥皂",
+    "Use Up Soap"
+  ],
+  "meet_cat": [
+    "“狮子头”听见名字就站起身，领你走向窗边。",
+    "Lionhead hears its name, gets up, and leads you over to the window."
+  ],
+  "cat_tomato": [
+    "猫叼着番茄走了。窗边空出来了，翻出去吧。",
+    "The cat walks off with the tomato. The window is clear now. Climb out."
+  ],
+  "eat_chips": [
+    "猫嚼完一片薯片，往旁边挪了半步，刚好够你翻窗。",
+    "The cat crunches a chip and moves aside. Just enough room to climb out the window."
+  ],
+  "consume": [
+    "吃饱了，总算肯让你过去。",
+    "Finally lets you pass."
+  ],
+  "receive_starch": [
+    "拿淀粉肠",
+    "Take Starch Sausage"
+  ],
+  "refocus": [
+    "面板亮着，开关有点高。够不着就换只手。",
+    "The panel's lit, and the switch is up high. Try your other hand."
+  ],
+  "office_alarm": [
+    "拎满一桶水去窗边。",
+    "Bring a full bucket to the window."
+  ],
+  "phase_count": [
+    "考核进度",
+    "Appraisal Progress"
+  ],
+  "missed_hit": [
+    "再打偏一次，你就得回这道门重新打卡。",
+    "One more miss and you're clocking back in at this door."
+  ],
+  "wake": [
+    "下班了吗？该回家吃番茄了……",
+    "Off work? Time to go home and eat some tomatoes."
+  ],
+  "plans": [
+    "桌上的方案",
+    "Proposals on the desk"
+  ],
+  "plans_reply": [
+    "桌上全是写完的策划案，谁什么时候写的？做梦的时候吗？",
+    "Finished proposals cover the desk. Who wrote these, and when? In my sleep?"
+  ],
+  "bonus_reply": [
+    "这是公司发的年终奖，一个180cm长的蛋挞。",
+    "It's the company year-end bonus: a 180cm-long egg tart."
+  ],
+  "dark_reply": [
+    "头顶的灯灭了，我的手和钟都不抖了。门开了。",
+    "The overhead light goes out. My hands and the clocks stop shaking. The door's open."
+  ],
+  "chip_joke": [
+    "这……这就是海鸥的人生意义！现在是我的了。",
+    "This is it! The meaning of a seagull's life! Now it's mine."
+  ],
+  "tissue": [
+    "卷纸",
+    "Toilet roll"
+  ],
+  "tissue_one": [
+    "这大概是用来防我过期的吧。",
+    "Guess this is to keep me from expiring."
+  ],
+  "tissue_two": [
+    "我是木乃茄。",
+    "I'm a Tomummy."
+  ],
+  "gold_reply": [
+    "挺帅的吧？感觉搞不好镇压着亚空间恶灵。",
+    "It's awesome, right? Feels like it's sealing away Warp daemons."
+  ],
+  "drawer_note": [
+    "读了18:00的值班守则。",
+    "Read the 18:00 shift rules."
+  ],
+  "stairs_hint": [
+    "番茄玩偶：等天变红了，回走廊用桶接满汁水。",
+    "Tomato plushie: When the sky's red, go back to the hall and fill the bucket with juice."
+  ],
+  "break_head_note": [
+    "碎掉的蛋挞，还有从时间里解脱的打卡人。只剩一把锤子。",
+    "The smashed tart, and the clock-puncher freed from time. Only a hammer is left."
+  ],
+  "peaceful_note": [
+    "时间走了，那个人也走了。他把锤子留了下来。",
+    "Time moved on, and so did the man. He left his hammer behind."
+  ],
+  "clocks": [
+    "这里的钟表怎么那么多？不想看见啊……走的时候把灯关了就看不见了吧。",
+    "Why so many clocks? I'll turn off the light on my way out so I won't see them."
+  ],
+  "take_doll": [
+    "你拿走了桌上的番茄玩偶。莫名觉得它看着有点讨厌。",
+    "You took the tomato plushie from the desk. It looks oddly annoying."
+  ],
+  "fit_tart": [
+    "这么长的蛋挞……要是我的手臂也有这么长就好了。要不试试看？",
+    "Such a long egg tart... Wish my arm was that long. Why not try it?"
+  ],
+  "empty_bonus": [
+    "这里原先放着我的年终奖。",
+    "My year-end bonus used to be here."
+  ],
+  "fit_btn": [
+    "换上蛋挞",
+    "Equip Egg Tart"
+  ],
+  "clock_intro": [
+    "那家伙挡住我回家的路了。",
+    "That guy's blocking my way home."
+  ],
+  "clock_check": [
+    "指针卡在17:59不动了。没记错的话，18:00才下班打卡。",
+    "Stuck at 17:59. Clock-out's at 18:00, if I remember right."
+  ],
+  "door_check": [
+    "我应该没忘什么吧。",
+    "I don't think I forgot anything."
+  ],
+  "lost_tart": [
+    "啊，我的王之力啊。罢了，也许它身上的东西更好用。",
+    "Ah, my Power of Kings! Oh well, maybe its parts are handier."
+  ],
+  "case_empty": [
+    "完美的喷火器！",
+    "The perfect flamethrower!"
+  ],
+  "window_first": [
+    "好大的番茄……我也得赶紧回家吃番茄了。",
+    "That tomato is huge. I need to get home and eat mine too."
+  ],
+  "window_again": [
+    "这玻璃焊死在这儿了！坚不可摧。",
+    "This glass is welded shut! Totally indestructible."
+  ],
+  "glass_broke": [
+    "破坏公司财产，这些小伙的钱包可惨了。",
+    "Destroying company property. Those guys' wallets are gonna hurt."
+  ],
+  "chair_intro": [
+    "拦路椅啊……那不是我家的吗？",
+    "A chair blocking the way... Wait, isn't that mine from home?"
+  ],
+  "supper_line": [
+    "之后的我，就是崭新的我了。",
+    "From here on out, I'm a brand-new me."
+  ],
+  "pa_call": [
+    "请……到前台。",
+    "Please... come to the front desk."
+  ],
+  "open_gate": [
+    "门已经开了。",
+    "The gate is open."
+  ],
+  "keep_hand": [
+    "先留着吧，以备不时之需。",
+    "Better keep it, just in case."
+  ],
+  "found_hammer": [
+    "你找到了锤子。",
+    "You found a hammer."
+  ],
+  "tap_dry": [
+    "水流了出来。",
+    "Water starts flowing."
+  ],
+  "tap_full": [
+    "用桶稳稳接住了水。",
+    "Caught the water cleanly in the bucket."
+  ],
+  "fear_elevator": [
+    "前面阴森森的，看着有点邪门……还要继续吗？",
+    "There's a weird, creepy chill ahead... Keep going?"
+  ],
+  "cars_laugh": [
+    "不对，那几辆车在笑我。我要把它们全砸烂。",
+    "Wait, no. Those cars are laughing at me. I'll smash them all."
+  ],
+  "car_lung": [
+    "主角于是掀开它的胸膛，取出它的肺。",
+    "And so the hero cracks open its chest and pulls out its lung."
+  ],
+  "car_brain": [
+    "于是主角撬开它的脑壳，掏出了大脑。",
+    "So the hero pries open its skull and pulls out its brain."
+  ],
+  "car_heart": [
+    "这车看着就贵。刚才笑我的就是你吧？！",
+    "This car looks way too expensive. You were the one laughing at me, weren't you?!"
+  ],
+  "wheel_found": [
+    "啊，有了这个，我就能更快回家了吧。",
+    "Oh, with this, I can get home faster, right?"
+  ],
+  "front_intro": [
+    "什么？！是老板……他肯定在堵门抓人回去上班！得想个办法……",
+    "What?! It's the boss... He's blocking the exit to drag us back to work! Gotta think..."
+  ],
+  "front_clear": [
+    "啊，忘了他只会发号施令，根本没眼力见。",
+    "Right, I forgot he's oblivious and only knows how to bark orders."
+  ],
+  "wet_floor": [
+    "现在地面湿滑，小心脚下。",
+    "The floor is wet now. Watch your step."
+  ],
+  "window_drop": [
+    "你想下楼，却不走楼梯也不坐电梯？",
+    "Trying to get downstairs without the stairs or the elevator?"
+  ],
+  "jump_king": [
+    "王从天降！",
+    "King from above!"
+  ],
+  "hospital_sign": [
+    "XX 医疗",
+    "XX Medical"
+  ],
+  "soap_mix": [
+    "挤点沐浴露接水",
+    "Fill with soapy water"
+  ],
+  "soap_ready": [
+    "桶里的水泛起了一层白沫。",
+    "Thick suds rise to the top of the bucket."
+  ],
+  "tomato_king": [
+    "血色番茄大王从马桶里冒了出来，谁也别想在加班后阻拦你吃番茄。",
+    "The Crimson Tomato King rises from the bowl, and nothing gets between an overtime worker and a tomato."
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "办公室 / OFFICE": [
+    "办公室",
+    "OFFICE"
+  ],
+  "打卡走廊 / CLOCK CORRIDOR": [
+    "打卡走廊",
+    "CLOCK-IN CORRIDOR"
+  ],
+  "玻璃长廊 / GLASS HALL": [
+    "玻璃长廊",
+    "GLASS HALL"
+  ],
+  "卫生间 / WASHROOM": [
+    "卫生间",
+    "WASHROOM"
+  ],
+  "循环电梯 / LOOPING ELEVATOR": [
+    "循环电梯",
+    "LOOPING ELEVATOR"
+  ],
+  "杂物间 / STORAGE": [
+    "杂物间",
+    "STORAGE"
+  ],
+  "前台 / RECEPTION": [
+    "前台",
+    "RECEPTION"
+  ],
+  "椅子庭院 / COURTYARD": [
+    "椅子庭院",
+    "CHAIR COURTYARD"
+  ],
+  "街道 / STREET": [
+    "街道",
+    "STREET"
+  ],
+  "家门 / DOORSTEP": [
+    "家门",
+    "DOORSTEP"
+  ],
+  "家 / HOME": [
+    "家",
+    "HOME"
+  ],
+  "找到够到高处开关的方法，再关灯离开。 / Reach the high switch, then leave.": [
+    "想办法够到高处的开关，关灯再走。",
+    "Find a way to reach the high switch, turn off the light, and leave."
+  ],
+  "他只想下班。观察时钟，或与他对抗。 / He just wants to clock out. Observe or confront.": [
+    "他只想下班。留意时钟，或直接对抗。",
+    "He just wants to clock out. Watch the clock, or confront him."
+  ],
+  "窗外的月亮不太对劲。去卫生间找找线索。 / Something is wrong with the moon. Find the washroom.": [
+    "窗外的月亮不太对劲。去卫生间找找线索。",
+    "Something's off with the moon outside. Check the washroom for clues."
+  ],
+  "带上水桶、接水，别忘了沐浴露。 / Take a bucket, fill it, and collect the soap.": [
+    "拿上水桶接水，别忘了沐浴露。",
+    "Grab a bucket, fill it with water, and don't forget the soap."
+  ],
+  "循环不会自行结束。试着求助。 / The loop will not end by itself. Ask for help.": [
+    "循环不会自己结束。试着求助。",
+    "The loop won't end on its own. Ask for help."
+  ],
+  "让卡住的柜子松动，找到新的移动方式。 / Loosen the cabinet and find a new way to move.": [
+    "弄松卡住的柜子，换种方式移动。",
+    "Loosen the stuck cabinet and find a new way to get around."
+  ],
+  "先听清他在说什么，再决定是否逃跑。 / Listen before deciding to run.": [
+    "先听清他在说什么，再决定要不要跑。",
+    "Hear what he's saying first, then decide whether to run."
+  ],
+  "想休息的椅子挡住去路。试试润滑或速度。 / Restless chairs block the way. Try soap or speed.": [
+    "想休息的椅子挡了路。试试润滑或提速。",
+    "Tired chairs block the way. Try soap or speed."
+  ],
+  "红灯一直亮着。寻找行人按钮。 / An endless red light. Find the pedestrian button.": [
+    "还得过完三条路口才能到家。今天谁也别想挡我吃番茄。",
+    "Have to clear all three crossings first. Nobody's keeping me from my tomatoes."
+  ],
+  "有谁还记得你？ / Does someone still remember you?": [
+    "还有谁记得你？",
+    "Does anyone still remember you?"
+  ],
+  "你已经到家了。 / You are home.": [
+    "你已经到家了。",
+    "You're home."
+  ],
+  "18:15。下班了吗？该回家吃番茄了。\n18:15. Is work over? Time to go home for a tomato.": [
+    "18:15。下班了吗？该回家吃番茄了。",
+    "18:15. Off work yet? Time to go home for a tomato."
+  ],
+  "17:59。他敲打的不是墙，是永远不到的下班时间。\n17:59. He hammers at a clock-out time that never arrives.": [
+    "17:59。下班时间一直没到，他还在敲墙。",
+    "17:59. He keeps hammering the wall. Clock-out time never comes."
+  ],
+  "太阳沉下去。另一颗红色的东西升了起来。\nThe sun sinks. Something red rises in its place.": [
+    "太阳落下，另一颗红色的东西升上来了。",
+    "The sun goes down. Something else red rises in its place."
+  ],
+  "这里比记忆中的卫生间更像家。\nThis washroom feels more like home than you remember.": [
+    "这里比记忆里的卫生间更像家。",
+    "This washroom feels more like home than you remember."
+  ],
+  "地下二层。地下二层。地下二层……\nBasement two. Basement two. Basement two...": [
+    "地下二层。地下二层。地下二层……",
+    "Basement 2. Basement 2. Basement 2..."
+  ],
+  "旧东西也可以带你去新的地方。\nOld things can take you somewhere new.": [
+    "旧东西照样能带你去新地方。",
+    "Old stuff can still take you somewhere new."
+  ],
+  "那个声音，似乎并不是在责备你。\nPerhaps that voice is not scolding you.": [
+    "那个声音好像不是在怪你。",
+    "Maybe that voice isn't scolding you."
+  ],
+  "连椅子都渴望休息。你又何尝不是。\nEven chairs long for rest. So do you.": [
+    "连椅子都想休息了，你也是。",
+    "Even the chairs want a break. So do you."
+  ],
+  "家就在对面。你不必抢在所有人之前。\nHome is across the road. You do not have to outrun everyone.": [
+    "家就在对面。",
+    "Home's just across the road."
+  ],
+  "猫抬起头，好像你从来没有离开过。\nThe cat looks up as if you never left.": [
+    "猫",
+    "Cat"
+  ],
+  "桌上放着一个番茄。今晚，你可以慢慢吃。\nA tomato waits on the table. Tonight, take your time.": [
+    "桌上放着一个番茄。",
+    "There's a tomato on the table."
+  ],
+  "别挡我吃番茄！": [
+    "别挡我吃番茄！",
+    "Move! I'm Eating Tomatoes!"
+  ],
+  "17:59 / 时钟": [
+    "17:59 / 时钟",
+    "17:59 / Clock"
+  ],
+  "番茄低语 / TOMATO WHISPERS": [
+    "番茄低语",
+    "TOMATO WHISPERS"
+  ],
+  "继续 / Continue": [
+    "继续",
+    "Continue"
+  ],
+  "18:15 打卡下班，回家吃番茄。": [
+    "18:15 打卡下班，回家吃番茄。",
+    "18:15 Clocked out. Going home for a tomato."
+  ],
+  "新游戏 / New Game": [
+    "新游戏",
+    "New Game"
+  ],
+  "继续游戏 / Resume": [
+    "继续游戏",
+    "Resume"
+  ],
+  "设置与控制 / Settings & Controls": [
+    "设置与控制",
+    "Settings & Controls"
+  ],
+  "退出游戏 / Quit": [
+    "退出游戏",
+    "Quit"
+  ],
+  "A/D 或 ← →  移动     F  交互     1–4  装备\nShift  切换     R  回溯     Tab  笔记     Esc  暂停\nF11  全屏": [
+    "A/D 或 ← →  移动     F  交互     1–4  装备\nShift  切换     R  回溯     Tab  笔记     Esc  暂停\nF11  全屏",
+    "A/D or ← →  Move     F  Interact     1–4  Equip\nShift  Cycle     R  Rewind     Tab  Notes     Esc  Pause\nF11  Fullscreen"
+  ],
+  "设置 / SETTINGS": [
+    "设置",
+    "SETTINGS"
+  ],
+  "切换全屏 / Toggle fullscreen": [
+    "切换全屏",
+    "Toggle fullscreen"
+  ],
+  "返回 / Back": [
+    "返回",
+    "Back"
+  ],
+  "没有存档 / NO SAVE": [
+    "没有存档",
+    "NO SAVE"
+  ],
+  "开始一段新的旅程吧。\nStart a new journey.": [
+    "开始新游戏吧。",
+    "Start a new game."
+  ],
+  "存档无法读取 / SAVE UNREADABLE": [
+    "存档无法读取",
+    "SAVE UNREADABLE"
+  ],
+  "可以重新开始旅程。\nYou can start a new journey.": [
+    "可以重新开始。",
+    "You can start over."
+  ],
+  "你回到这段记忆的开头。纸条上的话还在脑中。\nYou return to the start of this memory. The notes remain with you.": [
+    "你回到这段记忆的开头。纸条上的话你还记得。",
+    "You're back at the start of this memory. You still remember the notes."
+  ],
+  "暂停 / PAUSED": [
+    "暂停",
+    "PAUSED"
+  ],
+  "路还在。你可以休息。\nThe road will wait. You can rest.": [
+    "路还在，你可以歇会儿。",
+    "You can rest. The road isn't going anywhere."
+  ],
+  "继续 / Resume": [
+    "继续",
+    "Resume"
+  ],
+  "回溯当前场景 / Rewind this room": [
+    "回溯当前场景",
+    "Rewind this room"
+  ],
+  "设置 / Settings": [
+    "设置",
+    "Settings"
+  ],
+  "保存并回到标题 / Save and return to title": [
+    "保存并返回标题",
+    "Save & exit to title"
+  ],
+  "已收集 %d / 6 条线索\n\n": [
+    "已收集 %d / 6 条线索\n\n",
+    "Clues collected: %d / 6\n\n"
+  ],
+  "下班时间是 18:00。 / Clock-out is at 18:00.": [
+    "下班时间是 18:00。",
+    "Clock-out is at 18:00."
+  ],
+  "观察记录：患者将治疗室称为办公室。 / Observation: the patient calls the therapy room an office.": [
+    "XX 医疗",
+    "XX Medical"
+  ],
+  "需要帮助时，请按铃。 / Ring when you need help.": [
+    "需要帮助时请按铃。",
+    "Ring the bell if you need help."
+  ],
+  "今日治疗结束，请回家休息。 / Today's session is over. Please go home and rest.": [
+    "请……到前台。",
+    "Please... come to the front desk."
+  ],
+  "按下行人按钮，等待三秒。 / Press the pedestrian button and wait three seconds.": [
+    "还得过完三条路口才能到家。今天谁也别想挡我吃番茄。",
+    "Have to clear all three crossings first. Nobody's keeping me from my tomatoes."
+  ],
+  "门牌与病历上，是同一个名字。 / The doorplate and patient record bear the same name.": [
+    "病历",
+    "Medical Record"
+  ],
+  "还没有找到纸条。 / No notes found yet.": [
+    "还没有找到纸条。",
+    "No notes found yet."
+  ],
+  "工作笔记 / FIELD NOTES": [
+    "工作笔记",
+    "FIELD NOTES"
+  ],
+  "番茄玩偶 / Tomato": [
+    "番茄玩偶",
+    "Tomato plush"
+  ],
+  "年终奖 / Bonus": [
+    "年终奖",
+    "Year-end bonus"
+  ],
+  "高处开关 / High switch": [
+    "高处开关",
+    "High switch"
+  ],
+  "纸条 / Note": [
+    "纸条",
+    "Note"
+  ],
+  "打卡者 / Clock-puncher": [
+    "打卡者",
+    "Clock-puncher"
+  ],
+  "锤子 / Hammer": [
+    "锤子",
+    "Hammer"
+  ],
+  "记录 / Record": [
+    "记录",
+    "Record"
+  ],
+  "窗户 / Window": [
+    "窗户",
+    "Window"
+  ],
+  "水桶 / Bucket": [
+    "水桶",
+    "Bucket"
+  ],
+  "水龙头 / Tap": [
+    "水龙头",
+    "Tap"
+  ],
+  "沐浴露 / Soap": [
+    "沐浴露",
+    "Body wash"
+  ],
+  "告示 / Notice": [
+    "告示",
+    "Notice"
+  ],
+  "楼层按钮 / Floor": [
+    "楼层按钮",
+    "Floor button"
+  ],
+  "求助铃 / Help bell": [
+    "求助铃",
+    "Help bell"
+  ],
+  "卡住的柜子 / Stuck cabinet": [
+    "卡住的柜子",
+    "Stuck cabinet"
+  ],
+  "登记表 / Register": [
+    "登记表",
+    "Sign-in sheet"
+  ],
+  "喇叭头 / Speaker": [
+    "喇叭头",
+    "Speaker"
+  ],
+  "拦路椅 / Blocking chairs": [
+    "拦路椅",
+    "Chairs in the way"
+  ],
+  "行人说明 / Instructions": [
+    "行人说明",
+    "Instructions"
+  ],
+  "行人按钮 / Pedestrian button": [
+    "行人按钮",
+    "Pedestrian button"
+  ],
+  "门牌 / Doorplate": [
+    "门牌",
+    "Doorplate"
+  ],
+  "猫 / Cat": [
+    "猫",
+    "Cat"
+  ],
+  "晚餐 / Supper": [
+    "晚餐",
+    "Supper"
+  ],
+  "前进 / Continue": [
+    "前进",
+    "Continue"
+  ],
+  "原装手 / Hand": [
+    "原装手",
+    "Original hand"
+  ],
+  "长蛋挞 / Long tart": [
+    "长蛋挞",
+    "Long tart"
+  ],
+  "轮胎腿 / Wheel leg": [
+    "轮胎腿",
+    "Wheel leg"
+  ],
+  "获得番茄玩偶。按 R 回溯本场景，保留笔记。\nTomato acquired. Press R to rewind this room while keeping your notes.": [
+    "获得番茄玩偶。按 R 回溯本场景，笔记会保留。",
+    "Tomato plushie acquired. Press R to rewind this room and keep your notes."
+  ],
+  "180cm 年终奖。已装备：长、脆、勉强算一只手。\nA 180 cm bonus. Equipped: long, fragile, technically a hand.\n按数字键切换肢体。 / Use number keys to switch limbs.": [
+    "获得 180cm 年终奖。长、脆，勉强算只手。\n按数字键切换肢体。",
+    "180 cm bonus acquired. Long, fragile, technically a hand.\nUse number keys to switch limbs."
+  ],
+  "灯灭了。时钟终于不再盯着你。\nLights out. The clocks finally stop staring.": [
+    "灯灭了。时钟终于不再盯着你。",
+    "Lights out. The clocks finally stop staring."
+  ],
+  "太高了。需要一只很长的手。\nToo high. You need a very long arm.": [
+    "太高了，得有只很长的手。",
+    "Too high. You need a very long arm."
+  ],
+  "排班表：18:00 下班。别让他再等了。\nSchedule: clock out at 18:00. Do not make him wait.": [
+    "排班表：18:00 下班。别让他再等了。",
+    "Schedule: clock out at 18:00. Don't make him wait."
+  ],
+  "18:00。他放下锤子，终于走了。\n18:00. He puts down the hammer and finally leaves.": [
+    "18:00。他放下锤子，终于走了。",
+    "18:00. He puts down the hammer and finally leaves."
+  ],
+  "时针很高。长蛋挞可以够到它。\nThe clock hand is high up. The long tart can reach it.": [
+    "时针很高，长蛋挞够得着。",
+    "The clock hand is high up. The long tart can reach it."
+  ],
+  "获得锤子：短、坚硬。\nHammer acquired: short and solid.": [
+    "获得锤子：短、坚硬。",
+    "Hammer acquired: short and solid."
+  ],
+  "锤子仍在他手里。\nHe is still holding it.": [
+    "锤子还在他手里。",
+    "He's still holding the hammer."
+  ],
+  "观察记录：患者将治疗室称为办公室。签名：番茄医生。\nObservation: the patient calls the therapy room an office. Signed: Dr. Tomato.": [
+    "XX 医疗",
+    "XX Medical"
+  ],
+  "玻璃之外 / BEYOND THE GLASS": [
+    "玻璃之外",
+    "BEYOND THE GLASS"
+  ],
+  "巨大的番茄照亮夜空。这里很高。\nA giant tomato lights the sky. It is a long way down.": [
+    "巨大的番茄照亮夜空。这里很高。",
+    "A giant tomato lights the sky. It's a long way down."
+  ],
+  "离开窗边 / Step away": [
+    "离开窗边",
+    "Step away"
+  ],
+  "砸窗并跳下（回溯） / Break and jump (rewind)": [
+    "砸窗跳下（回溯）",
+    "Smash & jump (rewind)"
+  ],
+  "玻璃纹丝不动。需要锤子。\nThe glass does not move. You need a hammer.": [
+    "玻璃纹丝不动。需要锤子。",
+    "The glass won't budge. You need a hammer."
+  ],
+  "确认坠落 / CONFIRM FALL": [
+    "确认坠落",
+    "CONFIRM FALL"
+  ],
+  "这条路没有出口。番茄会将你带回场景入口。\nThere is no exit here. The tomato will rewind this room.": [
+    "这里没有出口。番茄会把你带回场景入口。",
+    "There's no exit here. The tomato will rewind this room."
+  ],
+  "回到窗边 / Stay": [
+    "回到窗边",
+    "Stay"
+  ],
+  "跳下并回溯 / Jump and rewind": [
+    "跳下回溯",
+    "Jump and rewind"
+  ],
+  "拿到空桶。可以到水龙头接水。\nEmpty bucket acquired. Fill it at the tap.": [
+    "拿到空桶。可以去水龙头接水。",
+    "Got an empty bucket. Fill it at the tap."
+  ],
+  "桶里装满了水。\nThe bucket is full.": [
+    "桶里装满了水。",
+    "The bucket is full."
+  ],
+  "水流过手指。需要一个容器。\nWater slips through your fingers. Find a container.": [
+    "水从指缝漏走了，得找个容器。",
+    "Water slips through your fingers. You need a container."
+  ],
+  "获得沐浴露：润滑。关键用途不会耗尽。\nSoap acquired: slippery. Enough for every essential puzzle.": [
+    "拿到沐浴露，可润滑，关键处不会耗尽。",
+    "Got soap: slippery. It won't run out on key uses."
+  ],
+  "需要帮助时，请按铃。求助不会扣工资。\nRing when you need help. Asking does not cost you your wages.": [
+    "需要帮助请按铃。求助不扣工资。",
+    "Ring for help. Asking won't dock your pay."
+  ],
+  "地下二层。按钮又回到了原点。试试旁边的求助铃。\nBasement two. The button resets. Try the help bell.": [
+    "地下二层。按钮又弹回原位。试试旁边的求助铃。",
+    "Basement 2. The button resets. Try the help bell."
+  ],
+  "有人回答：听到了。我们送你下楼。\nA voice answers: We hear you. We will take you downstairs.": [
+    "有人回应：听到了，这就送你下楼。",
+    "A voice answers: We hear you. We'll take you downstairs."
+  ],
+  "铰链松开了。获得轮胎腿，装备后移动更快。\nThe hinge loosens. Wheel leg acquired. Move faster while equipped.": [
+    "铰链松了。拿到轮胎腿，装备后走得更快。",
+    "The hinge loosens. Got the wheel leg. Equip it to move faster."
+  ],
+  "铰链卡住了，需要水或沐浴露。\nThe hinge is stuck. Water or soap could help.": [
+    "铰链卡住了，需要水或沐浴露。",
+    "The hinge is stuck. Water or soap might help."
+  ],
+  "今日治疗结束，请回家休息。你不需要证明自己值得休息。\nToday's session is over. Go home and rest. You do not have to earn your rest.": [
+    "请……到前台。",
+    "Please... come to the front desk."
+  ],
+  "请……到前台……领取您的物品。路上小心。\nPlease... collect your belongings... at reception. Take care on your way home.": [
+    "请……到前台……领取您的物品。路上小心。",
+    "Please... pick up your things... at reception. Get home safe."
+  ],
+  "椅子们滑向两旁，让出一条回家的路。\nThe chairs slide aside, opening a path home.": [
+    "椅子滑向两边，让出一条回家的路。",
+    "The chairs slide aside to clear a path home."
+  ],
+  "它们也想休息。用沐浴露润滑，或装备轮胎腿穿过。\nThey need rest too. Use soap or equip the wheel leg.": [
+    "它们也想休息。用沐浴露润滑，或装上轮胎腿穿过。",
+    "They need a rest too. Use soap or equip the wheel leg."
+  ],
+  "行人请按按钮，等待三秒后通行。\nPedestrians: press the button and wait three seconds.": [
+    "还得过完三条路口才能到家。今天谁也别想挡我吃番茄。",
+    "Have to clear all three crossings first. Nobody's keeping me from my tomatoes."
+  ],
+  "请求已收到。关掉对话后，等三秒。\nRequest received. Close this message and wait three seconds.": [
+    "请求已收到。关掉对话后，等三秒。",
+    "Request received. Close this message and wait three seconds."
+  ],
+  "绿灯了，可以安全通过。\nThe light is green. You can cross safely.": [
+    "绿灯了，可以安全通过。",
+    "The light's green. Safe to cross."
+  ],
+  "门牌的名字，与病历上的一样。这个家一直在等你。\nThe doorplate matches the patient record. This home has been waiting for you.": [
+    "病历",
+    "Medical Record"
+  ],
+  "猫蹭了蹭你的腿。不管换了多少零件，它仍认得你。\nThe cat rubs against your leg. However many parts you change, it knows you.": [
+    "猫蹭了蹭你的腿。不管换了多少零件，它还是认得你。",
+    "The cat rubs against your leg. No matter how many parts you swap, it still knows you."
+  ],
+  "这里安静了。\nIt is quiet now.": [
+    "这里安静了。",
+    "It's quiet now."
+  ],
+  "裂纹出现了。再攻击一次会折断蛋挞。也许还有别的办法。\nA crack appears. Another strike will break the tart. Perhaps there is another way.": [
+    "有裂纹了。再打一下，蛋挞就会断。也许还有别的办法。",
+    "A crack appears. One more hit will break the tart. Maybe there's another way."
+  ],
+  "杯头碎了，蛋挞也碎了。地上留下锤子。\nThe glass head breaks. So does the tart. A hammer remains.": [
+    "杯头碎了，蛋挞也碎了。地上留下一把锤子。",
+    "The glass head breaks. So does the tart. A hammer is left on the floor."
+  ],
+  "先带上番茄玩偶，再用长蛋挞关灯。\nTake the tomato and use the long tart to switch off the light.": [
+    "先带上番茄玩偶，再用长蛋挞关灯。",
+    "Take the tomato plush first, then use the long tart to turn off the light."
+  ],
+  "解决打卡者的执念，记得带走锤子。\nResolve the clock-puncher's obsession and take the hammer.": [
+    "解决打卡者的执念，记得带走锤子。",
+    "Settle the clock-puncher's obsession, and remember to take the hammer."
+  ],
+  "先取得沐浴露，并用水桶接水。\nCollect soap and fill the bucket first.": [
+    "先拿到沐浴露，再用水桶接水。",
+    "Get the soap and fill the bucket first."
+  ],
+  "电梯仍在循环。你可以求助。\nThe elevator is still looping. You can ask for help.": [
+    "电梯仍在循环。你可以求助。",
+    "The elevator is still looping. You can ask for help."
+  ],
+  "看看卡住的柜子里有什么。\nSee what is inside the stuck cabinet.": [
+    "看看卡住的柜子里有什么。",
+    "Check what's inside the stuck cabinet."
+  ],
+  "前台有一张写给你的纸条。\nThere is a note for you at reception.": [
+    "前台有一张写给你的纸条。",
+    "There's a note for you at reception."
+  ],
+  "先让椅子让路。\nGet the chairs to move aside first.": [
+    "先让椅子腾出路来。",
+    "Get the chairs out of the way first."
+  ],
+  "车流还没有停止。按按钮，等绿灯。\nTraffic has not stopped. Press the button and wait for green.": [
+    "还得过完三条路口才能到家。今天谁也别想挡我吃番茄。",
+    "Have to clear all three crossings first. Nobody's keeping me from my tomatoes."
+  ],
+  "先和等你的猫打个招呼。\nSay hello to the cat waiting for you.": [
+    "先和等你的猫打个招呼。",
+    "Say hello to the cat waiting for you first."
+  ],
+  "你吃下番茄。夜空渐渐恢复原来的颜色。\n\n远处，那座公司的招牌写着：番茄康复中心。\n\n换过所有零件的你，仍然可以回家。\n\n线索：%d / 6    切换：%d    回溯：%d\n打卡者：%s": [
+    "你吃下番茄。夜空慢慢变回原来的颜色。\n\n远处，那家公司的招牌写着：番茄康复中心。\n\n换过所有零件的你，还是可以回家。\n\n线索：%d    切换：%d    回溯：%d\n打卡者：%s",
+    "You eat the tomato. The night sky returns to its old colors.\n\nIn the distance, the company sign reads: Tomato Recovery Center.\n\nEven with every part replaced, you can still come home.\n\nClues: %d    Shifts: %d    Rewinds: %d\nClock-puncher: %s"
+  ],
+  "满足执念": [
+    "满足执念",
+    "Released"
+  ],
+  "击碎杯头": [
+    "击碎杯头",
+    "Shattered"
+  ],
+  "回家了 / HOME, AT LAST": [
+    "回家了",
+    "HOME, AT LAST"
+  ],
+  "再看一眼夜空 / Look at the night": [
+    "再看一眼夜空",
+    "Look at the night sky"
+  ],
+  "重新开始 / Play again": [
+    "重新开始",
+    "Play again"
+  ],
+  "返回标题 / Title": [
+    "返回标题",
+    "Title"
+  ],
+  "先找到桌上的番茄玩偶。\nFind the tomato on the desk first.": [
+    "先找到桌上的番茄玩偶。",
+    "Find the tomato plush on the desk first."
+  ],
+  "笔记": [
+    "笔记",
+    "Notes"
+  ],
+  "暂停": [
+    "暂停",
+    "Pause"
+  ],
+  "A/D  移动      Shift  切换": [
+    "A/D  移动      Shift  切换",
+    "A/D  Move      Shift  Equip"
+  ],
+  "      R  回溯": [
+    "      R  回溯",
+    "      R  Rewind"
+  ],
+  "可以通行": [
+    "可以通行",
+    "Walk"
+  ],
+  "等待绿灯…": [
+    "等待绿灯…",
+    "Wait for green…"
+  ],
+  "杯头不停敲打着打卡机，时间死死卡在17:59。\nA cup-headed figure keeps pounding the time clock, stuck at 17:59.": [
+    "杯头不停敲打着打卡机，时间死死卡在17:59。",
+    "A cup-headed figure keeps pounding the time clock. Time's stuck at 17:59."
+  ],
+  "观察 / Look": [
+    "观察",
+    "Look"
+  ],
+  "交谈 / Talk": [
+    "交谈",
+    "Talk"
+  ],
+  "出示排班表 / Show Schedule": [
+    "出示排班表",
+    "Show Schedule"
+  ],
+  "用蛋挞反击 / Strike with Egg Tart": [
+    "用蛋挞反击",
+    "Strike with Egg Tart"
+  ],
+  "再次反击（会失去长蛋挞） / Strike Again (Lose Long Egg Tart)": [
+    "再次反击（会失去长蛋挞）",
+    "Strike Again (Lose Long Egg Tart)"
+  ],
+  "退开 / Step Back": [
+    "退开",
+    "Step Back"
+  ],
+  "打卡机卡住了，时钟正好少了一分钟。\nThe time clock is jammed, missing exactly one minute.": [
+    "打卡机卡住了，时钟正好少了一分钟。",
+    "The time clock is jammed, exactly one minute short."
+  ],
+  "“时间没到，我不敢走。”\n\"Time isn't up. I dare not leave.\"": [
+    "“时间没到，我不敢走。”",
+    "\"Time's not up. I don't dare leave.\""
+  ],
+  "对照排班表后，得知只差把时针拨到18:00。\nChecking the schedule, you see it just needs the hour hand turned to 18:00.": [
+    "对照排班表后，只差把时针拨到18:00。",
+    "You check the schedule. All that's left is to turn the hour hand to 18:00."
+  ]
+}
