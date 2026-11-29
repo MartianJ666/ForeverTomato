@@ -1,8 +1,8 @@
-# Forever Tomato · 别挡我吃番茄！
+# Forever Tomato  别挡我吃番茄！
 
 Overtime is finally over. All you want is to get home and eat a tomato, except the hallway time clock is stuck at 17:59 and someone with an upside-down glass cup on their head is hammering away at it. In this 2D side-scrolling puzzle adventure built for [Game Off 2026](https://itch.io/jam/game-off-2026), you can strap a 180 cm egg tart onto your arm to hit switches well out of reach. When your work shift ends, pressing `Shift` cycles through your right-hand gear, changing how you solve whatever is blocking the door.
 
-加完班只想回家吃个番茄，走廊里的打卡机却死活卡在 17:59，还有个头上扣着玻璃杯的家伙正拿锤子砸它。这款在 [Game Off 2026](https://itch.io/jam/game-off-2026) 期间制作的 2D 横向解谜冒险游戏里，你可以把办公室找来的 180 厘米长蛋挞装在手臂上，去够那些平时摸不到的开关。想结束今天的班（shift），就按键盘上的 `Shift` 轮换右手装备，装上不同的东西，眼前这道题的解法就会跟着变。
+加完班只想回家吃个番茄，走廊里的打卡机却死活卡在 17:59，还有个头上扣着玻璃杯的家伙正拿锤子砸它。在这款在 [Game Off 2026](https://itch.io/jam/game-off-2026) 期间制作的 2D 横向解谜冒险游戏里，你可以把办公室找来的 180 厘米长蛋挞装在手臂上，去够那些平时摸不到的开关。想结束今天的班（shift），就按键盘上的 `Shift` 轮换右手装备，装上不同的东西，眼前这道题的解法就会跟着变。
 
 ## Running the Game / 运行方式
 
