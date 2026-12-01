@@ -1112,6 +1112,7 @@ func _exit_tree() -> void:
 	sound.stream=null
 
 func pulse(hz: float, seconds: float) -> void:
+	score.cue(seconds + 0.12)
 	var clip:=AudioStreamWAV.new()
 	clip.mix_rate=16000
 	clip.format=AudioStreamWAV.FORMAT_16_BITS
